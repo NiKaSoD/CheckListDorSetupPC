@@ -9,10 +9,4 @@
 - `style.css` — оформление
 - `app.js` — навигация, чеклист, интерактивная схема платы
 
-## Публикация на GitHub Pages
-1. Создайте репозиторий на GitHub и загрузите в корень три файла (`index.html`, `style.css`, `app.js`) и этот README.
-2. Settings → Pages → Build and deployment → Source: **Deploy from a branch**.
-3. Branch: `main`, папка `/ (root)` → Save.
-4. Через 1–2 минуты сайт будет доступен по адресу `https://<ваш-логин>.github.io/<имя-репозитория>/`.
-
-Локально можно просто открыть `index.html` в браузере.
+[Сайт (тык)](https://nikasod.github.io/CheckListDorSetupPC/)
